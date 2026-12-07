@@ -1,0 +1,6 @@
+{
+  "main.title": "GameFramework 演示",
+  "main.hint": "实体、UI、音频、配置、数据表、本地化",
+  "main.spawn": "生成实体",
+  "main.sound": "播放音效"
+}
