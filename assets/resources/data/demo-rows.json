@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Slime", "speed": 1.1 },
+  { "id": 2, "name": "Bat", "speed": 1.6 },
+  { "id": 3, "name": "Golem", "speed": 0.8 }
+]
