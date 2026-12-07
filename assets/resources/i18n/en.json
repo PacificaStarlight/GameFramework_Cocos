@@ -1,0 +1,6 @@
+{
+  "main.title": "GameFramework Demo",
+  "main.hint": "Entities, UI, audio, config, data table, localization",
+  "main.spawn": "Spawn entity",
+  "main.sound": "Play sound"
+}
